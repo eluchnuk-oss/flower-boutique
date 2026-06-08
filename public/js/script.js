@@ -1,35 +1,35 @@
-const images = document.querySelectorAll('.gallery img');
+const images = document.querySelectorAll(".gallery img");
 
-const modal = document.getElementById('modal');
+const modal = document.getElementById("modal");
 
-const modalImg = document.getElementById('modal-img');
+const modalImg = document.getElementById("modal-image");
 
-const closeBtn = document.querySelector('.close');
+const closeBtn = document.querySelector(".close");
 
-images.forEach(img => {
+images.forEach(image=>{
 
-    img.addEventListener('click', () => {
+image.addEventListener("click",()=>{
 
-        modal.style.display = 'block';
+modal.style.display="block";
 
-        modalImg.src = img.src;
-
-    });
+modalImg.src=image.src;
 
 });
 
-closeBtn.addEventListener('click', () => {
-
-    modal.style.display = 'none';
-
 });
 
-modal.addEventListener('click', (e) => {
+closeBtn.onclick=()=>{
 
-    if (e.target === modal) {
+modal.style.display="none";
 
-        modal.style.display = 'none';
+};
 
-    }
+window.onclick=(e)=>{
 
-});
+if(e.target==modal){
+
+modal.style.display="none";
+
+}
+
+};

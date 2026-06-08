@@ -1,0 +1,11 @@
+{
+    "name": "Blossom Boutique",
+    "short_name": "Blossom",
+    "lang": "en",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#d84d97",
+    "orientation": "portrait",
+    "icons": []
+}

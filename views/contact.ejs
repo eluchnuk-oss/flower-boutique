@@ -3,56 +3,95 @@
 
 <head>
 
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-    <title>Contact</title>
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="/css/style.css">
+<title>Contact</title>
+
+<link rel="stylesheet"
+href="/css/style.css">
 
 </head>
 
 <body>
 
-    <nav>
+<nav>
 
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/gallery">Gallery</a>
-        <a href="/contact">Contact</a>
+<div class="logo">
 
-    </nav>
+BLOSSOM BOUTIQUE
 
-    <section class="hero">
+</div>
 
-        <h1>Contact</h1>
+<ul>
 
-        <form action="/submit-form" method="POST">
+<li><a href="/">Home</a></li>
+<li><a href="/about">About</a></li>
+<li><a href="/gallery">Gallery</a></li>
+<li><a href="/contact">Contact</a></li>
 
-            <input type="text"
-                   name="name"
-                   placeholder="Your name"
-                   required>
+</ul>
 
-            <input type="email"
-                   name="email"
-                   placeholder="Your email"
-                   required>
+</nav>
 
-            <textarea name="message"
-                      placeholder="Message"
-                      required></textarea>
+<section class="contact-wrapper">
 
-            <button type="submit">
-                Send
-            </button>
+<div class="contact-card">
 
-        </form>
+<h1>
 
-        <p class="captcha">
-            reCAPTCHA placeholder
-        </p>
+Contact Us
 
-    </section>
+</h1>
+
+<p>
+
+We would love to hear from you.
+
+</p>
+
+<form action="/submit-form" method="POST">
+
+<input
+type="text"
+name="name"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+name="email"
+placeholder="Your Email"
+required>
+
+<textarea
+name="message"
+placeholder="Your Message"
+required></textarea>
+
+<button type="submit">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+Blossom Boutique © 2026
+
+</p>
+
+</footer>
 
 </body>
 

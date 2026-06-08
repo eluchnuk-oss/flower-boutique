@@ -1,37 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Home</title>
+<title>Blossom Boutique</title>
 
-    <link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/style.css">
 
 </head>
+<link rel="manifest"
+href="/manifest.json">
 
+<meta name="theme-color"
+content="#d84d97">
+
+<script>
+
+if("serviceWorker" in navigator){
+
+navigator.serviceWorker.register("/sw.js");
+
+}
+
+</script>
+<script>
+
+if("serviceWorker" in navigator){
+
+navigator.serviceWorker.register("/sw.js")
+
+.then(()=>console.log("Service Worker Registered"));
+
+}
+
+</script>
 <body>
 
-    <nav>
+<nav>
 
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/gallery">Gallery</a>
-        <a href="/contact">Contact</a>
+<div class="logo">
+BLOSSOM BOUTIQUE
+</div>
 
-    </nav>
+<ul>
 
-    <section class="hero">
+<li><a href="/">Home</a></li>
+<li><a href="/about">About</a></li>
+<li><a href="/gallery">Gallery</a></li>
+<li><a href="/contact">Contact</a></li>
 
-        <h1>SPA & Wellness</h1>
+</ul>
 
-        <p>
-            Welcome to my Node.js + Docker SPA project
-        </p>
+</nav>
 
-    </section>
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>BLOSSOM</h1>
+
+<h2>Luxury Floral Design</h2>
+
+<p>
+
+Exclusive bouquets crafted for weddings,
+birthdays and unforgettable celebrations.
+
+</p>
+
+<a href="/gallery" class="btn">
+
+Explore Collection
+
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="/images/flower1.jpg">
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+Blossom Boutique © 2026
+
+</p>
+
+</footer>
 
 </body>
-
 </html>
